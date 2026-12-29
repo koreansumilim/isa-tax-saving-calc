@@ -1,0 +1,17 @@
+{
+  "name": "ISA절세노트 — 2027 ISA 비과세·손익통산 절세 비교 계산기",
+  "short_name": "ISA절세노트",
+  "description": "ISA와 일반계좌 세금 비교, 손익통산, 만기 후 연금계좌 전환 추가 세액공제 시뮬레이터.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7F0",
+  "theme_color": "#FBF7F0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
